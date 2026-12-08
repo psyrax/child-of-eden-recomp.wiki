@@ -2,8 +2,8 @@
 
 # Child of Eden — static recompilation
 
-An unofficial static recompilation of **Child of Eden** (Xbox 360, 2011) into a native x86_64 executable for Linux
-(it also runs on Windows on the developer's PC). The game's PowerPC code is translated to C++ with
+An unofficial static recompilation of **Child of Eden** (Xbox 360, 2011) into a native x86_64 executable for **Linux**,
+**Windows** and **Xbox Series X|S** (Developer Mode, as a sideloaded UWP package). The game's PowerPC code is translated to C++ with
 [rexglue-sdk](https://github.com/rexglue/rexglue-sdk) and linked against its Xenia-derived runtime, which renders
 with Vulkan. No emulator runs at play time.
 
@@ -34,6 +34,8 @@ output contains game code and data and must not be redistributed. Releases are s
 - **Build machine:** x86_64 Linux PC with a Radeon RX 9070 XT (and an integrated Radeon 740M used as a stand-in for a
   handheld GPU). All builds and bot runs.
 - **ROG Ally** running CachyOS: where a person plays.
-- **Windows PC** with an NVIDIA GPU: Windows build (scripts not published yet).
+- **Windows PC** with an NVIDIA GPU: Windows build, Vulkan or D3D12 (scripts not published yet).
+- **Xbox Series X** in Developer Mode: the UWP port; plays at 1280x720 (Series S not tested yet). See
+  [docs/xbox.md](https://github.com/psyrax/child-of-eden-recomp/blob/main/docs/xbox.md).
 
 This project is developed with an AI coding agent directed by a person; see the AI disclosure in the README.
