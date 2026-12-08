@@ -29,6 +29,9 @@ Last updated: 2026-12-06. The short version is in the [README](https://github.co
 - [ ] **HDR:** D3D12 and Vulkan prototypes exist (off by default). They need a review on a real HDR monitor, then
       to be published as patches. Note: their numbers in the private series (0008–0015) collide with patch 0008 here
       and will be renumbered.
+- [ ] **Xbox Series X|S:** plays on a Series X in Developer Mode
+      ([docs/xbox.md](https://github.com/psyrax/child-of-eden-recomp/blob/main/docs/xbox.md)). Left: switch the TV to
+      HDR from the app (the console reports no SMPTE 2084 mode at 4K 59.94 Hz) and try a Series S.
 - [ ] **Gyro aiming on the ROG Ally:** implemented, but InputPlumber presents the controller without the sensor.
       Only tested with a virtual controller.
 
