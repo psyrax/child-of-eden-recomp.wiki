@@ -11,7 +11,9 @@ with Vulkan. No emulator runs at play time.
 a person on a ROG Ally, the other four only by the test bot with debug cheats. See [[TODO]] for what is left.
 
 The repository holds no game code and no game data. To build anything you need your own copy of the game; the build
-output contains game code and data and must not be redistributed. Releases are source-only.
+output contains game code and data and must not be redistributed. Since v0.3.0,
+[releases](https://github.com/psyrax/child-of-eden-recomp/releases) include a Linux package that builds the game on
+your machine from your own disc image; no release contains the game itself.
 
 ## Pages
 
